@@ -17,3 +17,9 @@ const logger = createLogger({
 });
 
 module.exports = logger;
+
+// Provide a createLogger helper for CommonJS consumers that expect a
+// named export (compatibility with the TypeScript `logger.ts` API).
+module.exports.createLogger = function (scope) {
+  return logger.child({ scope });
+};

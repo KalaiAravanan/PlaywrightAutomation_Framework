@@ -1,0 +1,13 @@
+node_modules/
+playwright-report/
+tta-report/
+allure-results/
+test-results/
+*.log
+.env
+package-lock.json
+.DS_Store
+
+# keep logs folder tracked via .gitkeep
+logs/*
+!logs/.gitkeep
